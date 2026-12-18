@@ -205,7 +205,7 @@ self-contained work** (separate account, so it doesn't consume Claude's usage li
 
 ```sh
 # Read-only review / bug hunt — the default. Findings written to a durable file.
-codex exec --cd /home/sakamoto/Projects/repos/cablecheck --sandbox read-only \
+codex exec --cd /home/sakamoto/Projects/repos/cablecheck-worktree/main --sandbox read-only \
   --output-last-message .claude/workflows/codex-findings.md "<prompt>"
 
 # Delegate an actual edit only when explicitly offloading a self-contained task:
